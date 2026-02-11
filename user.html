@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>USER</title>
+</head>
+<body>
+    <h2>USER DETAILS</h2>
+    <p><strong>Name:</strong><span id="name"></span></p>
+    <p><strong>From:</strong><span id="from"></span></p>
+    <p><strong>To:</strong><span id="to"></span></p>
+    <p><strong>Date:</strong><span id="date"></span></p>
+    <button onclick="clearData()">clear data</button>
+    <script>
+        document.getElementById("name").innerText=localStorage.getItem("name");
+        document.getElementById("from").innerText=localStorage.getItem("from");
+        document.getElementById("to").innerText=localStorage.getItem("to");
+        document.getElementById("date").innerText=localStorage.getItem("date");
+        function clearData(){
+            localStorage.clear();
+            alert("data cleared");
+            window.location.href="customer.html";
+        }
+    </script>
+</body>
+</html>
